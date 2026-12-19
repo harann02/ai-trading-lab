@@ -1,0 +1,13 @@
+{
+ "format": 1,
+ "seq": 1320,
+ "ledger_count": 19,
+ "ledger_max_id": 19,
+ "ledger_chain_head": "200fdb328d4e2d68c871a88bc5820a7c3b73714f3808e9bb18f5b1a48ef549b8",
+ "db_sha256": "24dc5514a65541e1a4621e4d12c0bb5942115c324c2f295f881014611967404f",
+ "db_bytes": 76374016,
+ "integrity": "ok",
+ "run_id": "50461550592-1",
+ "built_on_sha": "53338e43bfd4a7e927b48d2d36398fef6035c763",
+ "written_utc": "2026-12-19T07:47:27+00:00"
+}
