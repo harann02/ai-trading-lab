@@ -1,0 +1,604 @@
+{
+"skips": [
+{
+"ts": "2026-12-25T19:23:54+00:00",
+"job": "auto",
+"reason": "monitor: 2026-12-25 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-24 already recorded: running as monitor",
+"run_id": "51835905261"
+},
+{
+"ts": "2026-12-25T19:39:02+00:00",
+"job": "auto",
+"reason": "monitor: 2026-12-25 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-24 already recorded: running as monitor",
+"run_id": "51837684778"
+},
+{
+"ts": "2026-12-25T19:54:01+00:00",
+"job": "auto",
+"reason": "monitor: 2026-12-25 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-24 already recorded: running as monitor",
+"run_id": "51839424353"
+},
+{
+"ts": "2026-12-25T20:09:04+00:00",
+"job": "auto",
+"reason": "monitor: 2026-12-25 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-24 already recorded: running as monitor",
+"run_id": "51841192566"
+},
+{
+"ts": "2026-12-25T20:23:55+00:00",
+"job": "auto",
+"reason": "monitor: 2026-12-25 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-24 already recorded: running as monitor",
+"run_id": "51842976349"
+},
+{
+"ts": "2026-12-25T20:39:00+00:00",
+"job": "auto",
+"reason": "monitor: 2026-12-25 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-24 already recorded: running as monitor",
+"run_id": "51844747496"
+},
+{
+"ts": "2026-12-25T20:54:01+00:00",
+"job": "auto",
+"reason": "monitor: 2026-12-25 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-24 already recorded: running as monitor",
+"run_id": "51846484285"
+},
+{
+"ts": "2026-12-25T21:09:14+00:00",
+"job": "auto",
+"reason": "monitor: 2026-12-25 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-24 already recorded: running as monitor",
+"run_id": "51848227528"
+},
+{
+"ts": "2026-12-25T21:23:46+00:00",
+"job": "auto",
+"reason": "monitor: 2026-12-25 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-24 already recorded: running as monitor",
+"run_id": "51849994665"
+},
+{
+"ts": "2026-12-25T21:38:50+00:00",
+"job": "auto",
+"reason": "monitor: 2026-12-25 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-24 already recorded: running as monitor",
+"run_id": "51851752156"
+},
+{
+"ts": "2026-12-25T21:53:54+00:00",
+"job": "auto",
+"reason": "monitor: 2026-12-25 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-24 already recorded: running as monitor",
+"run_id": "51853454614"
+},
+{
+"ts": "2026-12-25T21:59:03+00:00",
+"job": "auto",
+"reason": "monitor: 2026-12-25 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-24 already recorded: running as monitor",
+"run_id": "51854013559"
+},
+{
+"ts": "2026-12-25T23:28:04+00:00",
+"job": "auto",
+"reason": "monitor: 2026-12-25 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-24 already recorded: running as monitor",
+"run_id": "51864179567"
+},
+{
+"ts": "2026-12-25T23:58:53+00:00",
+"job": "auto",
+"reason": "monitor: 2026-12-25 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-24 already recorded: running as monitor",
+"run_id": "51867561331"
+},
+{
+"ts": "2026-12-26T01:44:03+00:00",
+"job": "auto",
+"reason": "monitor: 2026-12-25 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-24 already recorded: running as monitor",
+"run_id": "51879170967"
+},
+{
+"ts": "2026-12-28T13:09:06+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-24 already recorded: running as monitor",
+"run_id": "52301507874"
+},
+{
+"ts": "2026-12-28T13:24:01+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-24 already recorded: running as monitor",
+"run_id": "52304051622"
+},
+{
+"ts": "2026-12-28T13:39:04+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-24 already recorded: running as monitor",
+"run_id": "52306596475"
+},
+{
+"ts": "2026-12-28T13:54:06+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-24 already recorded: running as monitor",
+"run_id": "52309122200"
+},
+{
+"ts": "2026-12-28T14:09:19+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-24 already recorded: running as monitor",
+"run_id": "52311706694"
+},
+{
+"ts": "2026-12-28T14:23:59+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-24 already recorded: running as monitor",
+"run_id": "52314428224"
+},
+{
+"ts": "2026-12-28T21:53:57+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-28 already recorded: running as monitor",
+"run_id": "52393456746"
+},
+{
+"ts": "2026-12-28T21:59:02+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-28 already recorded: running as monitor",
+"run_id": "52394270329"
+},
+{
+"ts": "2026-12-28T23:18:27+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-28 already recorded: running as monitor",
+"run_id": "52406855933"
+},
+{
+"ts": "2026-12-28T23:59:07+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-28 already recorded: running as monitor",
+"run_id": "52412811409"
+},
+{
+"ts": "2026-12-29T03:58:30+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-28 already recorded: running as monitor",
+"run_id": "52445003854"
+},
+{
+"ts": "2026-12-29T13:09:04+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-28 already recorded: running as monitor",
+"run_id": "52527304761"
+},
+{
+"ts": "2026-12-29T13:24:11+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-28 already recorded: running as monitor",
+"run_id": "52529887681"
+},
+{
+"ts": "2026-12-29T13:39:07+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-28 already recorded: running as monitor",
+"run_id": "52532494007"
+},
+{
+"ts": "2026-12-29T13:53:58+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-28 already recorded: running as monitor",
+"run_id": "52535090286"
+},
+{
+"ts": "2026-12-29T14:08:58+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-28 already recorded: running as monitor",
+"run_id": "52537771332"
+},
+{
+"ts": "2026-12-29T14:24:00+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-28 already recorded: running as monitor",
+"run_id": "52540509293"
+},
+{
+"ts": "2026-12-29T21:54:06+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-29 already recorded: running as monitor",
+"run_id": "52621779790"
+},
+{
+"ts": "2026-12-29T21:58:47+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-29 already recorded: running as monitor",
+"run_id": "52622589500"
+},
+{
+"ts": "2026-12-29T23:59:05+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-29 already recorded: running as monitor",
+"run_id": "52641426467"
+},
+{
+"ts": "2026-12-30T01:40:42+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-29 already recorded: running as monitor",
+"run_id": "52656372363"
+},
+{
+"ts": "2026-12-30T02:11:58+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-29 already recorded: running as monitor",
+"run_id": "52660663579"
+},
+{
+"ts": "2026-12-30T13:09:05+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-29 already recorded: running as monitor",
+"run_id": "52756481557"
+},
+{
+"ts": "2026-12-30T13:23:51+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-29 already recorded: running as monitor",
+"run_id": "52759001834"
+},
+{
+"ts": "2026-12-30T13:38:58+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-29 already recorded: running as monitor",
+"run_id": "52761515720"
+},
+{
+"ts": "2026-12-30T13:53:56+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-29 already recorded: running as monitor",
+"run_id": "52764017932"
+},
+{
+"ts": "2026-12-30T14:09:02+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-29 already recorded: running as monitor",
+"run_id": "52766561276"
+},
+{
+"ts": "2026-12-30T14:23:58+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-29 already recorded: running as monitor",
+"run_id": "52769204319"
+},
+{
+"ts": "2026-12-30T21:53:59+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-30 already recorded: running as monitor",
+"run_id": "52847554391"
+},
+{
+"ts": "2026-12-30T21:59:16+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-30 already recorded: running as monitor",
+"run_id": "52848318079"
+},
+{
+"ts": "2026-12-30T23:58:54+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-30 already recorded: running as monitor",
+"run_id": "52866375592"
+},
+{
+"ts": "2026-12-31T01:06:20+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-30 already recorded: running as monitor",
+"run_id": "52875774354"
+},
+{
+"ts": "2026-12-31T01:55:28+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-30 already recorded: running as monitor",
+"run_id": "52882190567"
+},
+{
+"ts": "2026-12-31T13:09:00+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-30 already recorded: running as monitor",
+"run_id": "52970250780"
+},
+{
+"ts": "2026-12-31T13:23:55+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-30 already recorded: running as monitor",
+"run_id": "52972396950"
+},
+{
+"ts": "2026-12-31T13:38:53+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-30 already recorded: running as monitor",
+"run_id": "52974558025"
+},
+{
+"ts": "2026-12-31T13:54:14+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-30 already recorded: running as monitor",
+"run_id": "52976680488"
+},
+{
+"ts": "2026-12-31T14:09:07+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-30 already recorded: running as monitor",
+"run_id": "52978850375"
+},
+{
+"ts": "2026-12-31T14:23:59+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-30 already recorded: running as monitor",
+"run_id": "52981059843"
+},
+{
+"ts": "2026-12-31T21:53:53+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53044236083"
+},
+{
+"ts": "2026-12-31T21:58:57+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53044827446"
+},
+{
+"ts": "2026-12-31T23:59:15+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53058774492"
+},
+{
+"ts": "2027-01-01T01:35:20+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53069956336"
+},
+{
+"ts": "2027-01-01T02:06:50+00:00",
+"job": "auto",
+"reason": "monitor: outside NYSE hours (09:30-16:00 ET); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53073438890"
+},
+{
+"ts": "2027-01-01T13:08:59+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53142855718"
+},
+{
+"ts": "2027-01-01T13:23:56+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53144536939"
+},
+{
+"ts": "2027-01-01T13:39:00+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53146193345"
+},
+{
+"ts": "2027-01-01T13:53:59+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53147852449"
+},
+{
+"ts": "2027-01-01T14:09:03+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53149533939"
+},
+{
+"ts": "2027-01-01T14:23:58+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53151270695"
+},
+{
+"ts": "2027-01-01T14:38:57+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53153000276"
+},
+{
+"ts": "2027-01-01T14:53:59+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53154693086"
+},
+{
+"ts": "2027-01-01T15:09:10+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53156431320"
+},
+{
+"ts": "2027-01-01T15:24:03+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53158209774"
+},
+{
+"ts": "2027-01-01T15:38:57+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53159989957"
+},
+{
+"ts": "2027-01-01T15:53:52+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53161753875"
+},
+{
+"ts": "2027-01-01T16:08:50+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53163551684"
+},
+{
+"ts": "2027-01-01T16:23:56+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53165390759"
+},
+{
+"ts": "2027-01-01T16:38:59+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53167204789"
+},
+{
+"ts": "2027-01-01T16:53:58+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53169002694"
+},
+{
+"ts": "2027-01-01T17:09:21+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53170828824"
+},
+{
+"ts": "2027-01-01T17:24:00+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53172691098"
+},
+{
+"ts": "2027-01-01T17:38:50+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53174527495"
+},
+{
+"ts": "2027-01-01T17:53:54+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53176317732"
+},
+{
+"ts": "2027-01-01T18:08:58+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53178132983"
+},
+{
+"ts": "2027-01-01T18:23:54+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53180001148"
+},
+{
+"ts": "2027-01-01T18:38:57+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53181861659"
+},
+{
+"ts": "2027-01-01T18:53:51+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53183659198"
+},
+{
+"ts": "2027-01-01T19:08:54+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53185494251"
+},
+{
+"ts": "2027-01-01T19:23:57+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53187313941"
+},
+{
+"ts": "2027-01-01T19:39:01+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53189121172"
+},
+{
+"ts": "2027-01-01T19:54:08+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53190896531"
+},
+{
+"ts": "2027-01-01T20:08:56+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53192700283"
+},
+{
+"ts": "2027-01-01T20:23:55+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53194527067"
+},
+{
+"ts": "2027-01-01T20:38:57+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53196332235"
+},
+{
+"ts": "2027-01-01T20:47:12+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53197311074"
+},
+{
+"ts": "2027-01-01T20:53:57+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53198106628"
+},
+{
+"ts": "2027-01-01T21:08:56+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53199903637"
+},
+{
+"ts": "2027-01-01T21:23:56+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53201726927"
+},
+{
+"ts": "2027-01-01T21:38:56+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53203506501"
+},
+{
+"ts": "2027-01-01T21:53:57+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53205259939"
+},
+{
+"ts": "2027-01-01T21:58:59+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53205817443"
+},
+{
+"ts": "2027-01-01T23:58:52+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53219652481"
+},
+{
+"ts": "2027-01-02T01:44:16+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53231168083"
+},
+{
+"ts": "2027-01-02T02:11:34+00:00",
+"job": "auto",
+"reason": "monitor: 2027-01-01 is not an NYSE session (weekend/holiday); EOD scan for 2026-12-31 already recorded: running as monitor",
+"run_id": "53234045413"
+}
+]
+}
